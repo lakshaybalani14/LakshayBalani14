@@ -1,16 +1,55 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**lakshaybalani14/LakshayBalani14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Developer | Data Science & ML Enthusiast
 
-Here are some ideas to get you started:
+I'm a passionate developer focused on building scalable, user-centric applications that solve real-world problems. I specialize in modern web technologies and have a keen interest about learning & developing AI models and LLMs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech Stack
+
+    Frontend:
+
+    React
+
+    Tailwind
+
+    CSS
+
+    Vite
+
+    Framer Motion
+
+
+Backend & Database:
+
+    NodeJS
+
+    ExpressJS
+
+    Supabase (Postgres)
+
+
+🌟 Featured Project: PolicySetu
+
+LIVE DEMO : https://policysetu.vercel.app/
+
+
+A comprehensive digital governance platform designed to bridge the gap between government schemes and citizens.
+
+Goal: 
+
+Simple access to government benefits , polices & application process for rural and urban citizens.
+Key Features:
+🔐 Secure Authentication with Role-Based Access (Admin/Citizen)
+📝 Streamlined Application Processing
+📊 Real-time Application Tracking Dashboard
+🌍 Multilingual Support (English, Hindi, Punjabi)
+Tech: React, Supabase, Tailwind CSS, Framer Motion.
+
+📫 Connect with Me
+
+LinkedIn : https://www.linkedin.com/in/lakshay-balani-57201b319/
+
+Email: lakshaybalani1234@gmail.com
+ 
+
+
