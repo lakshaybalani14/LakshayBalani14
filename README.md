@@ -2,7 +2,7 @@ Hi there 👋
 
 🚀 Full Stack Developer | Data Science & ML Enthusiast
 
-I'm a passionate developer focused on building scalable, user-centric applications that solve real-world problems. I specialize in modern web technologies and have a keen interest about learning & developing AI models and LLMs.
+I'm a passionate Full Stack Web developer focused on building scalable, user-centric applications that solve real-world problems. I specialize in modern web technologies and have a keen interest about learning & developing AI models and LLMs.
 
 🛠️ Tech Stack
 
