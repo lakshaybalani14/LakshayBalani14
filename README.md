@@ -38,12 +38,19 @@ A comprehensive digital governance platform designed to bridge the gap between g
 Goal: 
 
 Simple access to government benefits , polices & application process for rural and urban citizens.
+
 Key Features:
+
 🔐 Secure Authentication with Role-Based Access (Admin/Citizen)
+
 📝 Streamlined Application Processing
+
 📊 Real-time Application Tracking Dashboard
+
 🌍 Multilingual Support (English, Hindi, Punjabi)
+
 Tech: React, Supabase, Tailwind CSS, Framer Motion.
+
 
 📫 Connect with Me
 
